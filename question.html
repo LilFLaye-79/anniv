@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#190d12">
+    <title>A Little Question For You</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="question-page">
+
+    <header class="navbar">
+        <a href="index.html" class="logo">OUR CHRONICLE</a>
+        <nav class="nav-links">
+            <a href="index.html">BACK TO OUR STORY</a>
+        </nav>
+    </header>
+
+    <main class="question-main">
+        <div class="question-card" id="questionCard">
+            <p class="eyebrow">A VERY IMPORTANT QUESTION</p>
+
+            <div class="question-heart">♡</div>
+
+            <h1 id="questionText">DO YOU LOVE ME?</h1>
+
+            <p class="question-subtitle" id="questionSubtitle">
+                Choose wisely, my love.
+            </p>
+
+            <div class="question-buttons">
+                <button class="yes-button" id="yesButton">YES, OF COURSE!</button>
+                <button class="no-button" id="noButton">NO</button>
+            </div>
+
+            <div class="answer-message" id="answerMessage">
+                <h2>YAYYYYY SABI KO NA NGA BA ♡</h2>
+                <p>
+                    And I hope you know that I love you more than words
+                    could ever explain. Thank you for being my favorite
+                    person and my greatest blessing.
+                </p>
+                <p class="answer-signature">Forever ONLY yours.</p>
+                <a href="index.html" class="hero-button">BACK TO OUR STORY</a>
+            </div>
+        </div>
+    </main>
+
+    <div class="music-player">
+        <img src="assets/images/album.jpg" alt="Music cover" class="music-cover">
+
+        <div class="music-info">
+            <span class="music-title">Heaven - Our Anniversary Theme Song</span>
+            <span class="music-artist">Bryce Adams</span>
+            <div class="equalizer" id="equalizer">
+                <i></i><i></i><i></i><i></i>
+            </div>
+        </div>
+
+        <button id="musicToggle" class="music-toggle" aria-label="Play music">
+            ▶
+        </button>
+
+        <audio id="anniversaryAudio" loop>
+            <source src="assets/music/music1.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
